@@ -7,6 +7,7 @@
 📍 Aguascalientes, México  
 Building better workflows, one solution at a time.
 
+[![Portfolio](https://img.shields.io/badge/3D%20Portfolio-Visit-FF8759?style=for-the-badge)](https://josuetrujillo-vr.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-josuetrujillo--vr-181717?style=for-the-badge&logo=github)](https://github.com/josuetrujillo-vr)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-714B67?style=for-the-badge&logo=gmail&logoColor=white)](mailto:st3144@utr.edu.mx)
 
@@ -83,11 +84,27 @@ Provided technical support, resolved customer issues, and trained new agents.
 
 ## 🚀 Projects
 
-| Project | What it's about | Technologies |
-| --- | --- | --- |
-| 🐱 **Odoo PLM – KiCad Integration** | Connecting engineering and ERP workflows for BOM management and traceability. | Odoo · KiCad · PLM |
-| ⚖️ **Digital Legal Management System** | Organizing legal cases, documents, users, and PDF reports. | PHP · JavaScript · SQL Server |
-| 🕶️ **VR Shooter — Oculus Quest 3** | An interactive experience with targets, collisions, and life-point mechanics. | A-Frame · WebVR |
+<div align="center">
+
+<a href="https://josuetrujillo-vr.github.io/"><img src="https://josuetrujillo-vr.github.io/assets/images/models/bus.webp" width="32%" alt="3D bus, VoyMX" /></a>
+<a href="https://josuetrujillo-vr.github.io/"><img src="https://josuetrujillo-vr.github.io/assets/images/models/terrarium.webp" width="32%" alt="3D terrarium, Terrario Vivo" /></a>
+<a href="https://josuetrujillo-vr.github.io/"><img src="https://josuetrujillo-vr.github.io/assets/images/models/fog.webp" width="32%" alt="3D city under fog, Niebla" /></a>
+
+**[See them move in my 3D portfolio →](https://josuetrujillo-vr.github.io/)**
+
+</div>
+
+| Project | What it's about | Technologies | Code |
+| --- | --- | --- | --- |
+| 🚌 **[VoyMX](https://josuetrujillo-vr.github.io/#project-voymx)** | Public transit planner for Aguascalientes, web and mobile prototype. | Next.js · Expo · PostGIS | Private |
+| 📺 **[CastBridge](https://josuetrujillo-vr.github.io/#project-castbridge)** | Cast media and your screen to a TV without ads or accounts. | Java · Android · Google Cast | [Open](https://github.com/josuetrujillo-vr/castbridge-android) |
+| ⏱️ **[Qrono](https://josuetrujillo-vr.github.io/#project-qrono)** | Attendance for small teams with a dynamic QR, no biometrics. | React · Supabase · PostgreSQL | [Open](https://github.com/josuetrujillo-vr/qrono) |
+| 🌱 **[Terrario Vivo](https://josuetrujillo-vr.github.io/#project-terrario)** | A simulated world that keeps living while you are away. | TypeScript · Vite | Private |
+| 🌫️ **[Niebla](https://josuetrujillo-vr.github.io/#project-niebla)** | A city map covered in fog that clears as you walk. | React · MapLibre · Supabase | Private |
+| 📻 **[Frecuencia 93.7](https://josuetrujillo-vr.github.io/#project-frecuencia)** | Psychological horror inside a radio booth. | TypeScript · Web Audio | Private |
+| 🐱 **Odoo PLM – KiCad Integration** | Connecting engineering and ERP workflows for BOM management and traceability. | Odoo · KiCad · PLM | Private |
+| ⚖️ **Digital Legal Management System** | Organizing legal cases, documents, users, and PDF reports. | PHP · JavaScript · SQL Server | Private |
+| 🕶️ **VR Shooter — Oculus Quest 3** | An interactive experience with targets, collisions, and life-point mechanics. | A-Frame · WebVR | — |
 
 ## 📊 GitHub activity
 
