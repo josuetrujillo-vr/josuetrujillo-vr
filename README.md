@@ -23,7 +23,7 @@ Building better workflows, one solution at a time.
 
 ## 👨‍💻 About me
 
-I'm a software development graduate interested in **ERP systems, web development, and process automation**. I enjoy solving technical problems and creating tools that make everyday work easier for teams.
+I'm a software engineering graduate (Software Development and Management, August 2026) interested in **ERP systems, web development, and process automation**. I enjoy solving technical problems and creating tools that make everyday work easier for teams.
 
 At **Electronic Cats**, I administer and customize **Odoo 18 Community**, supporting workflows across accounting, inventory, purchases, PLM, and engineering traceability.
 
@@ -88,7 +88,7 @@ Provided technical support, resolved customer issues, and trained new agents.
 
 <a href="https://josuetrujillo-vr.github.io/"><img src="https://josuetrujillo-vr.github.io/assets/images/models/bus.webp" width="32%" alt="3D bus, VoyMX" /></a>
 <a href="https://josuetrujillo-vr.github.io/"><img src="https://josuetrujillo-vr.github.io/assets/images/models/terrarium.webp" width="32%" alt="3D terrarium, Terrario Vivo" /></a>
-<a href="https://josuetrujillo-vr.github.io/"><img src="https://josuetrujillo-vr.github.io/assets/images/models/fog.webp" width="32%" alt="3D city under fog, Niebla" /></a>
+<a href="https://josuetrujillo-vr.github.io/"><img src="https://josuetrujillo-vr.github.io/assets/images/models/diffusion.webp" width="32%" alt="3D screen turning noise into a picture, SD-Turbo offline" /></a>
 
 **[See them move in my 3D portfolio →](https://josuetrujillo-vr.github.io/)**
 
@@ -100,7 +100,7 @@ Provided technical support, resolved customer issues, and trained new agents.
 | 📺 **[CastBridge](https://josuetrujillo-vr.github.io/#project-castbridge)** | Cast media and your screen to a TV without ads or accounts. | Java · Android · Google Cast | [Open](https://github.com/josuetrujillo-vr/castbridge-android) |
 | ⏱️ **[Qrono](https://josuetrujillo-vr.github.io/#project-qrono)** | Attendance for small teams with a dynamic QR, no biometrics. | React · Supabase · PostgreSQL | [Open](https://github.com/josuetrujillo-vr/qrono) |
 | 🌱 **[Terrario Vivo](https://josuetrujillo-vr.github.io/#project-terrario)** | A simulated world that keeps living while you are away. | TypeScript · Vite | Private |
-| 🌫️ **[Niebla](https://josuetrujillo-vr.github.io/#project-niebla)** | A city map covered in fog that clears as you walk. | React · MapLibre · Supabase | Private |
+| 🖼️ **[SD-Turbo offline](https://josuetrujillo-vr.github.io/#project-sdturbo)** | Text to image on your own computer, no GPU and no internet once installed. | Python · PyTorch · Gradio | [Open](https://github.com/josuetrujillo-vr/sd-turbo-offline-cpu) |
 | 📻 **[Frecuencia 93.7](https://josuetrujillo-vr.github.io/#project-frecuencia)** | Psychological horror inside a radio booth. | TypeScript · Web Audio | Private |
 | 🐱 **Odoo PLM – KiCad Integration** | Connecting engineering and ERP workflows for BOM management and traceability. | Odoo · KiCad · PLM | Private |
 | ⚖️ **Digital Legal Management System** | Organizing legal cases, documents, users, and PDF reports. | PHP · JavaScript · SQL Server | Private |
